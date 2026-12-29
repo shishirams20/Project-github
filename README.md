@@ -1,2 +1,2 @@
-# Projrct-github
+# Project-github
 Project checking github
