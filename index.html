@@ -1,11 +1,15 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hello, World!</title>
+  <title>Hello, My World!</title>
   <style>
-    * { box-sizing: border-box }
+    * {
+      box-sizing: border-box
+    }
+
     body {
       margin: 0;
       min-height: 100vh;
@@ -16,10 +20,29 @@
       color: ivory;
       font-family: 'Segoe UI', sans-serif;
     }
-    main { text-align: center; padding: 3rem 0 }
-    svg { display: block; width: min(85vw, 470px); margin: auto; overflow: visible }
-    .planet { animation: float 6s ease-in-out infinite }
-    @keyframes float { 50% { transform: translateY(-10px) } }
+
+    main {
+      text-align: center;
+      padding: 3rem 0
+    }
+
+    svg {
+      display: block;
+      width: min(85vw, 470px);
+      margin: auto;
+      overflow: visible
+    }
+
+    .planet {
+      animation: float 6s ease-in-out infinite
+    }
+
+    @keyframes float {
+      50% {
+        transform: translateY(-10px)
+      }
+    }
+
     h1 {
       margin: 0;
       font-size: clamp(2.5rem, 13vw, 8rem);
@@ -29,40 +52,56 @@
       background-clip: text;
       color: transparent;
     }
-    p { color: #ccc4ea; font-size: clamp(1rem, 2vw, 1.25rem); margin: 1rem 0 0 }
-    @media (prefers-reduced-motion: reduce) { .planet { animation: none } }
-    @media (forced-colors: active) { h1 { color: CanvasText } }
+
+    p {
+      color: #ccc4ea;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      margin: 1rem 0 0
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .planet {
+        animation: none
+      }
+    }
+
+    @media (forced-colors: active) {
+      h1 {
+        color: CanvasText
+      }
+    }
   </style>
 </head>
+
 <body>
   <main>
     <svg viewBox="0 0 460 280" aria-hidden="true">
       <defs>
         <radialGradient id="sphere" cx=".3" cy=".15" r=".85">
-          <stop stop-color="#ffedaf"/>
-          <stop offset=".36" stop-color="#ff967d"/>
-          <stop offset=".68" stop-color="#d653a6"/>
-          <stop offset=".92" stop-color="#6533ac"/>
-          <stop offset="1" stop-color="#9c72ed"/>
+          <stop stop-color="#ffedaf" />
+          <stop offset=".36" stop-color="#ff967d" />
+          <stop offset=".68" stop-color="#d653a6" />
+          <stop offset=".92" stop-color="#6533ac" />
+          <stop offset="1" stop-color="#9c72ed" />
         </radialGradient>
-        <path id="star" d="M0-12 Q1-1 9 0 Q1 1 0 12 Q-1 1-9 0 Q-1-1 0-12" fill="#fff0ce"/>
+        <path id="star" d="M0-12 Q1-1 9 0 Q1 1 0 12 Q-1 1-9 0 Q-1-1 0-12" fill="#fff0ce" />
       </defs>
-      <use href="#star" x="102" y="65"/>
-      <use href="#star" x="353" y="191"/>
-      <use href="#star" x="311" y="30"/>
+      <use href="#star" x="102" y="65" />
+      <use href="#star" x="353" y="191" />
+      <use href="#star" x="311" y="30" />
       <g fill="#c2adff">
-        <circle cx="39" cy="128" r="2"/>
-        <circle cx="150" cy="236" r="3"/>
-        <circle cx="401" cy="151" r="2"/>
-        <circle cx="170" cy="24" r="2"/>
-        <circle cx="73" cy="222" r="1.5"/>
+        <circle cx="39" cy="128" r="2" />
+        <circle cx="150" cy="236" r="3" />
+        <circle cx="401" cy="151" r="2" />
+        <circle cx="170" cy="24" r="2" />
+        <circle cx="73" cy="222" r="1.5" />
       </g>
       <g class="planet">
         <g transform="translate(230 137) rotate(-21)">
-          <ellipse rx="175" ry="35" fill="none" stroke="#bc96ff" stroke-width="9"/>
-          <circle r="96" fill="url(#sphere)"/>
-          <path d="M-175 0 A175 35 0 0 0 175 0" fill="none" stroke="#ffdbb6" stroke-width="9"/>
-          <path d="M-186 0 A186 44 0 0 0 186 0" fill="none" stroke="#e4bfff" stroke-width="2"/>
+          <ellipse rx="175" ry="35" fill="none" stroke="#bc96ff" stroke-width="9" />
+          <circle r="96" fill="url(#sphere)" />
+          <path d="M-175 0 A175 35 0 0 0 175 0" fill="none" stroke="#ffdbb6" stroke-width="9" />
+          <path d="M-186 0 A186 44 0 0 0 186 0" fill="none" stroke="#e4bfff" stroke-width="2" />
         </g>
       </g>
     </svg>
@@ -70,4 +109,5 @@
     <p>Every universe starts with a single line of code.</p>
   </main>
 </body>
+
 </html>
